@@ -15,4 +15,4 @@ resources:
 images:
   - name: guestbook
     newName: ghcr.io/df-heg/guestbook-gitops
-    newTag: main-4f0caee
+    newTag: main-4551858
